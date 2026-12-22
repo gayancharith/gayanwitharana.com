@@ -2,6 +2,13 @@
   "schemaVersion": 1,
   "recipes": [
     {
+      "slug": "iced-coffee",
+      "title": "Iced coffee",
+      "serves": 2,
+      "url": "/recipes/iced-coffee.json",
+      "hash": "c7f80d9bcfb2f3a9"
+    },
+    {
       "slug": "red-lentil-dhal",
       "title": "Red lentil dhal",
       "serves": 4,

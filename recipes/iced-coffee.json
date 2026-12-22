@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "slug": "iced-coffee",
+  "title": "Iced coffee",
+  "serves": 2,
+  "ingredients": [
+    {
+      "id": "coffee",
+      "name": "instant coffee",
+      "amount": 2,
+      "unit": "tsp",
+      "staple": false
+    },
+    {
+      "id": "water",
+      "name": "hot water",
+      "amount": 2,
+      "unit": "tbsp",
+      "staple": true
+    },
+    {
+      "id": "honey",
+      "name": "honey",
+      "amount": 2,
+      "unit": "tsp",
+      "staple": false
+    },
+    {
+      "id": "milk",
+      "name": "cold fresh milk",
+      "amount": 250,
+      "unit": "ml",
+      "staple": false
+    },
+    {
+      "id": "ice",
+      "name": "ice cubes",
+      "staple": false
+    }
+  ],
+  "sections": [
+    {
+      "title": "Make",
+      "steps": [
+        {
+          "number": 1,
+          "text": "Put instant coffee in a jug, add hot water and whisk with the mixer until smooth and frothy.",
+          "ingredientIds": [
+            "coffee",
+            "water"
+          ],
+          "checks": [],
+          "cue": "the coffee turns pale and foamy."
+        },
+        {
+          "number": 2,
+          "text": "Add honey and mix it in.",
+          "ingredientIds": [
+            "honey"
+          ],
+          "checks": [
+            "honey"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Pour in cold fresh milk and whisk again with the mixer until frothy.",
+          "ingredientIds": [
+            "milk"
+          ],
+          "checks": []
+        },
+        {
+          "number": 4,
+          "text": "Fill two glasses with ice cubes, pour the coffee over, and enjoy.",
+          "ingredientIds": [
+            "ice"
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}
