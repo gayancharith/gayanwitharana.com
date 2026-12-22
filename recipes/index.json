@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "slug": "red-lentil-dhal",
+      "title": "Red lentil dhal",
+      "serves": 4,
+      "url": "/recipes/red-lentil-dhal.json",
+      "hash": "b627452adaf556fb"
+    }
+  ]
+}

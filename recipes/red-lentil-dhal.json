@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "slug": "red-lentil-dhal",
+  "title": "Red lentil dhal",
+  "serves": 4,
+  "ingredients": [
+    {
+      "id": "lentils",
+      "name": "red lentils",
+      "amount": 1,
+      "unit": "cup",
+      "staple": false
+    },
+    {
+      "id": "water",
+      "name": "water",
+      "amount": 3,
+      "unit": "cups",
+      "staple": true
+    },
+    {
+      "id": "turmeric",
+      "name": "ground turmeric",
+      "amount": 1,
+      "unit": "tsp",
+      "staple": true
+    },
+    {
+      "id": "salt",
+      "name": "salt",
+      "amount": 1,
+      "unit": "tsp",
+      "staple": true
+    },
+    {
+      "id": "onion",
+      "name": "onion",
+      "amount": 1,
+      "staple": false
+    },
+    {
+      "id": "garlic",
+      "name": "garlic",
+      "amount": 3,
+      "unit": "cloves",
+      "staple": false
+    },
+    {
+      "id": "ginger",
+      "name": "fresh ginger",
+      "amount": 1,
+      "unit": "thumb",
+      "staple": false
+    },
+    {
+      "id": "tomato",
+      "name": "tomatoes",
+      "amount": 2,
+      "staple": false
+    },
+    {
+      "id": "ghee",
+      "name": "ghee",
+      "amount": 2,
+      "unit": "tbsp",
+      "staple": false
+    },
+    {
+      "id": "cumin",
+      "name": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp",
+      "staple": true
+    },
+    {
+      "id": "chilli",
+      "name": "dried red chillies",
+      "amount": 2,
+      "staple": false
+    },
+    {
+      "id": "lemon",
+      "name": "lemon",
+      "amount": 0.5,
+      "staple": false
+    }
+  ],
+  "sections": [
+    {
+      "title": "Prep",
+      "steps": [
+        {
+          "number": 1,
+          "text": "Rinse red lentils until the water runs clear.",
+          "ingredientIds": [
+            "lentils"
+          ],
+          "checks": []
+        },
+        {
+          "number": 2,
+          "text": "Finely chop onion and tomatoes. Thinly slice garlic and grate fresh ginger.",
+          "ingredientIds": [
+            "onion",
+            "tomato",
+            "garlic",
+            "ginger"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "title": "Cook",
+      "steps": [
+        {
+          "number": 3,
+          "text": "Simmer red lentils with water, ground turmeric and salt, half covered.",
+          "ingredientIds": [
+            "lentils",
+            "water",
+            "turmeric",
+            "salt"
+          ],
+          "timerSeconds": 1200,
+          "checks": [
+            "salt"
+          ],
+          "cue": "the lentils collapse when stirred."
+        },
+        {
+          "number": 4,
+          "text": "Heat ghee in a small pan and add cumin seeds and dried red chillies.",
+          "ingredientIds": [
+            "ghee",
+            "cumin",
+            "chilli"
+          ],
+          "timerSeconds": 30,
+          "checks": [],
+          "cue": "the seeds crackle and darken one shade."
+        },
+        {
+          "number": 5,
+          "text": "Add onion and cook until golden at the edges.",
+          "ingredientIds": [
+            "onion"
+          ],
+          "timerSeconds": 480,
+          "checks": []
+        },
+        {
+          "number": 6,
+          "text": "Add garlic, fresh ginger and tomatoes and cook until the tomato breaks down.",
+          "ingredientIds": [
+            "garlic",
+            "ginger",
+            "tomato"
+          ],
+          "timerSeconds": 300,
+          "checks": []
+        },
+        {
+          "number": 7,
+          "text": "Pour the pan over the lentils, stir, and finish with a squeeze of lemon.",
+          "ingredientIds": [
+            "lemon"
+          ],
+          "checks": [
+            "lemon"
+          ]
+        }
+      ]
+    }
+  ]
+}
