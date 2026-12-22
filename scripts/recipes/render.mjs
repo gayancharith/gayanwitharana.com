@@ -154,9 +154,11 @@ ${body}
 `
 }
 
-function renderStep(step) {
+function renderStep(step, ingredientNames) {
+  const checkedNames = step.checks.map((id) => ingredientNames.get(id))
   const notes = [
     step.timerSeconds !== undefined && `Timer: ${formatDuration(step.timerSeconds)}`,
+    checkedNames.length > 0 && `Check you added: ${escapeHtml(checkedNames.join(', '))}`,
     step.cue && `Look for: ${escapeHtml(step.cue)}`
   ].filter(Boolean)
   const noteHtml = notes.map((note) => `<span class="meta">${note}</span>`).join('')
@@ -164,6 +166,7 @@ function renderStep(step) {
 }
 
 export function renderRecipePage(recipe) {
+  const ingredientNames = new Map(recipe.ingredients.map(({ id, name }) => [id, name]))
   const ingredients = recipe.ingredients
     .map((ingredient) => `        <li>${escapeHtml(ingredientLine(ingredient))}</li>`)
     .join('\n')
@@ -171,7 +174,7 @@ export function renderRecipePage(recipe) {
     .map(
       (section) => `      <h2>${escapeHtml(section.title)}</h2>
       <ol class="steps" start="${section.steps[0].number}">
-${section.steps.map(renderStep).join('\n')}
+${section.steps.map((step) => renderStep(step, ingredientNames)).join('\n')}
       </ol>`
     )
     .join('\n')
